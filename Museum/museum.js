@@ -27,7 +27,7 @@ function sourceList(sources) {
 
 function showExhibit(exhibit, button) {
   exhibitButton = button;
-  for (const field of ["kind", "title", "date", "story", "reading", "question"]) {
+  for (const field of ["kind", "title", "date", "story", "reading"]) {
     document.getElementById("exhibit-" + field).textContent = exhibit[field];
   }
   detailPhoto.alt = exhibit.image.alt;

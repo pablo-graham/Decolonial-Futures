@@ -117,7 +117,6 @@ h1 em { color: var(--rust); font-weight: 500; }
 h3 { font: 700 1.5rem/1.2 var(--serif); }
 .reflection h3 { margin: .4rem 0 1rem; font-size: clamp(1.7rem,3.5vw,2.8rem); }
 .reflection p + p { margin-top: 1rem; }
-.question { padding: .9rem 1.1rem; background: #ecdfce; border-left: 3px solid var(--rust); font-style: italic; }
 .accordion { border-bottom: 1px solid var(--line); padding: .6rem .15rem; font-size: .84rem; }
 .accordion:first-child { margin-top: .65rem; border-top: 1px solid var(--line); }
 .accordion summary { font-weight: 700; cursor: pointer; }
