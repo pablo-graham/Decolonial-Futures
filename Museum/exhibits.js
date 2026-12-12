@@ -111,7 +111,7 @@ const museumRooms = [
       {
         kind: "Journal reflection", title: "Who Gets to Tell Our Stories?", date: "Week 8 journal · Pablo Ruiz",
         image: {file: "Cherri%CC%81e-Moraga.jpeg", alt: "Black-and-white portrait of Cherríe Moraga looking to one side", caption: "Chicana writer Cherríe Moraga, whose oral history provides another example of telling one’s own story."},
-        story: "In his Week 8 journal, Pablo Ruiz remembers being taught to look for reliable sources in school, including government and university sites. Reading Linda Tuhiwai Smith gave him more questions to ask: Who designed the research? Who owns it? Who benefits from it?",
+        story: "Pablo Ruiz remembers being taught to look for reliable sources in school, including government and university sites. Reading Linda Tuhiwai Smith gave him more questions to ask: Who designed the research? Who owns it? Who benefits from it?",
         reading: "In Decolonizing Methodologies, Smith examines how research tied to colonial power treated Indigenous peoples as subjects of study and discounted their own accounts. Apply Ruiz’s questions to a label in this museum. Giving the people whose experiences it describes a say in what gets shared could change who speaks, what details matter, and who the exhibit serves.",
         sources: [
           ["Cherríe Moraga: A Vital Voice · Brava for Women in the Arts", "https://www.brava.org/fierce-badass/2017/7/25/cherrie-moraga"],
