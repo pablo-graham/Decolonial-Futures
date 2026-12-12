@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A virtual museum of Chicanx and Latinx resistance, curated by Pablo Ruiz.">
+  <title>What We Carry Forward</title>
+  <link rel="stylesheet" href="museum.css">
+  <script defer src="exhibits.js"></script>
+  <script defer src="museum.js"></script>
+</head>
+<body>
+  <a class="skip" href="#museum">Skip to the museum</a>
+  <header class="masthead">
+    <a class="wordmark" href="#entrance">
+      <span class="mark" aria-hidden="true"><span></span></span>
+      <span>What We Carry Forward<small>THE VIRTUAL MUSEUM</small></span>
+    </a>
+    <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false" aria-label="Museum audio">
+      <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span id="sound-label" aria-hidden="true">Sound off</span>
+    </button>
+  </header>
+  <audio id="entrance-audio" src="assets/1004%20Agustin%20Gonzalez%20Flores.mp3" preload="none" loop hidden></audio>
+
+  <main id="museum" tabindex="-1">
+    <section class="slide entrance" id="entrance" aria-labelledby="entrance-title">
+      <div class="intro">
+        <p class="kicker"><span></span> VIRTUAL EXHIBITION</p>
+        <h1 id="entrance-title" tabindex="-1">What We<br>Carry <em>Forward</em></h1>
+        <p class="subtitle">A museum of Chicanx &amp; Latinx resistance</p>
+        <p class="intro-text">Walk through four rooms about how communities confront inequality, organize for change, and remember the stories that keep them going.</p>
+        <a class="primary-action" href="#inequality">Enter the museum <span aria-hidden="true">→</span></a>
+        <div class="listening">
+          <div class="listening-header">
+            <button class="play-button" id="play-button" type="button" aria-label="Play Agustín González Flores’s interview"><span id="play-symbol" aria-hidden="true">▶</span></button>
+            <div>
+              <p class="listening-label">AT THE ENTRANCE</p>
+              <p class="speaker">Agustín González Flores</p>
+              <p id="audio-caption">Bracero oral history · In Spanish</p>
+            </div>
+          </div>
+          <div class="listening-links">
+            <a href="https://braceroarchive.org/items/185/" target="_blank" rel="noopener">Read the Spanish transcript <span aria-hidden="true">↗</span></a>
+            <a href="https://minersutep.sharepoint.com/:u:/s/OralHistory2018AudioFilesExport/EXtVqKXxmKtBslLj1sAPKtcBx03KQLU8y4eFWZ39XGKDoQ" target="_blank" rel="noopener">Listen at UTEP <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="media-status" id="media-status" role="status" hidden></p>
+          <label id="local-audio" class="local-audio" hidden>
+            Use a copy of the UTEP recording
+            <input id="audio-file" type="file" accept="audio/*,.mp3,.m4a,.wav">
+          </label>
+        </div>
+      </div>
+      <figure class="facade">
+        <img src="assets/entrance.jpg" alt="Sunlit stucco museum exterior with palm trees, a stone arch, and wooden double doors">
+        <a class="door" href="#inequality" aria-label="Open the museum doors"><span>Enter here <b aria-hidden="true">↗</b></span></a>
+        <figcaption>THE ENTRANCE</figcaption>
+      </figure>
+    </section>
+
+    <div id="rooms"></div>
+
+    <section class="slide courtyard" id="courtyard" aria-labelledby="courtyard-title" hidden>
+      <div class="courtyard-hero">
+        <img src="assets/courtyard.jpg" alt="Sunlit museum courtyard seen from a covered arcade">
+        <div>
+          <p class="kicker"><span></span> OUTDOOR EXIT</p>
+          <h2 id="courtyard-title" tabindex="-1">The courtyard</h2>
+        </div>
+      </div>
+      <div class="exit-content">
+        <article class="reflection" aria-labelledby="reflection-title">
+          <p class="kicker"><span></span> FINAL REFLECTION</p>
+          <h3 id="reflection-title">What happens after we hear a story?</h3>
+          <p>Listening to a worker describe his own life changes what a labor contract can tell us. The contract can show he had permission to work. His testimony can tell us what it felt like to wait in the cold, what he learned, and what he took pride in. The walkout students also knew something about their schools that the people running them could overlook. They made that knowledge public and asked their schools to change.</p>
+          <p>That is what connects the rooms for me. When people can tell their own stories, their communities have something to build on. We can ask who made the rules, whose knowledge was left out, and what it would take to treat people with dignity now.</p>
+        </article>
+        <aside class="exit-reference">
+          <section aria-labelledby="sources-title">
+            <h3 id="sources-title">Sources &amp; credits</h3>
+            <div id="sources"></div>
+            <p class="credit">Curated by Pablo Ruiz. The exterior and courtyard are original generated illustrations of a fictional museum. Gallery display cards point to the original historical objects and writings.</p>
+          </section>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="route">
+    <nav aria-label="Museum route">
+      <button type="button" class="direction" id="previous" aria-label="Previous location"><span aria-hidden="true">←</span><span class="direction-text">Previous</span></button>
+      <ol id="stops">
+        <li><a href="#entrance" aria-label="Entrance" aria-current="location"><span>Entrance</span><small aria-hidden="true">Entrance</small></a></li>
+        <li><a href="#inequality" aria-label="Room 1, Racialization And Inequality"><span>1<span class="sr-only">. </span></span><small>Inequality</small></a></li>
+        <li><a href="#resistance" aria-label="Room 2, Resistance"><span>2<span class="sr-only">. </span></span><small>Resistance</small></a></li>
+        <li><a href="#memory" aria-label="Room 3, Cultural Memory"><span>3<span class="sr-only">. </span></span><small>Memory</small></a></li>
+        <li><a href="#healing" aria-label="Room 4, Healing And Transformation"><span>4<span class="sr-only">. </span></span><small>Healing</small></a></li>
+        <li><a href="#courtyard" aria-label="Outdoor exit"><span>Exit</span><small aria-hidden="true">Courtyard</small></a></li>
+      </ol>
+      <button type="button" class="direction" id="next" aria-label="Next location"><span class="direction-text">Next</span><span aria-hidden="true">→</span></button>
+    </nav>
+  </footer>
+
+  <dialog id="exhibit-dialog" aria-labelledby="exhibit-title">
+    <div class="dialog-top"><p class="kicker" id="exhibit-kind"></p><button class="close" type="button" aria-label="Close exhibit" autofocus>×</button></div>
+    <div class="dialog-body">
+      <h2 id="exhibit-title"></h2>
+      <p class="dialog-date" id="exhibit-date"></p>
+      <figure class="exhibit-figure">
+        <img id="exhibit-photo" alt="">
+        <figcaption id="exhibit-caption"></figcaption>
+      </figure>
+      <p id="exhibit-story"></p>
+      <p id="exhibit-reading"></p>
+    </div>
+  </dialog>
+  <noscript><p class="noscript">Enable JavaScript to open the museum’s galleries. <a href="../Museum%20Research%20and%20Exhibit%20Plan.md">Read the exhibit plan</a>.</p></noscript>
+</body>
+</html>
