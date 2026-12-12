@@ -14,12 +14,16 @@ let exhibitButton = null;
 function sourceList(sources) {
   const list = element("ul", "source-list");
   for (const [label, url] of sources) {
-    const link = element("a", "", label);
-    link.href = url;
-    link.target = "_blank";
-    link.rel = "noopener";
     const item = element("li", "");
-    item.append(link);
+    if (url) {
+      const link = element("a", "", label);
+      link.href = url;
+      link.target = "_blank";
+      link.rel = "noopener";
+      item.append(link);
+    } else {
+      item.textContent = label;
+    }
     list.append(item);
   }
   return list;
@@ -90,7 +94,7 @@ museumRooms.forEach((room, index) => {
 
 const sources = document.querySelector("#sources");
 const interviewCredits = element("details", "accordion");
-interviewCredits.append(element("summary", "", "Entrance audio and course context"), sourceList(entranceSources));
+interviewCredits.append(element("summary", "", "González Flores’s audio and transcript"), sourceList(entranceSources));
 sources.append(interviewCredits);
 for (const room of museumRooms) {
   const details = element("details", "accordion");

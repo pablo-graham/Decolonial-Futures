@@ -9,10 +9,10 @@ const museumRooms = [
         story: "Articles VIII and IX of the treaty addressed property and citizenship for Mexicans in the territories that came under U.S. control. One provision left the timing of full citizenship rights to Congress. The wording tells us what governments agreed to at the end of the war.",
         reading: "Laura E. Gómez examines how U.S. conquest reorganized political and racial power in New Mexico. In a separate family account from South Texas, Gloria Anzaldúa recalls her grandmother losing land and descendants being locked out of a family cemetery. Together, these accounts help us ask how a promise works once people have to defend it.",
         sources: [
-          ["The Treaty of Guadalupe Hidalgo · National Archives teaching resources", "https://www.archives.gov/education/lessons/guadalupe-hidalgo"],
-          ["Treaty, Articles VIII and IX · National Archives", "https://www.archives.gov/milestone-documents/treaty-of-guadalupe-hidalgo"],
+          ["Treaty of Guadalupe Hidalgo, first page of the negotiated copy shown · DocsTeach, National Archives", "https://docsteach.org/document/guadalupe-hidalgo-original/"],
+          ["Ratified treaty, Articles VIII and IX · National Archives", "https://www.archives.gov/milestone-documents/treaty-of-guadalupe-hidalgo"],
           ["Gómez · Where Mexicans Fit in the New American Racial Order", "https://www.jstor.org/stable/j.ctt1pwt9vn.7"],
-          ["Anzaldúa · The Homeland, Aztlán / El otro México, pp. 28–30", "../Readings/Chp%201-Borderlands.pdf"]
+          ["Gloria E. Anzaldúa. “The Homeland, Aztlán / El otro México.” Borderlands/La Frontera, pp. 28–30."]
         ]
       },
       {
@@ -21,12 +21,10 @@ const museumRooms = [
         story: "Agustín González Flores joined the Bracero Program in 1943. In the recording you hear in the museum, he remembers waiting in the cold and going hungry at the contracting center in Chihuahua before taking farm jobs in Texas and California. He also recalls the friendships he made and the pride he took in his work.",
         reading: "The Bracero Program recruited Mexican workers on temporary contracts to meet U.S. labor demand. Mae Ngai’s history of immigration restrictions and Natalia Molina’s work on racial scripts give us a way to ask how U.S. policy could welcome Mexican labor while limiting workers’ ability to stay. González Flores’s account shows how those rules shaped his everyday life.",
         sources: [
-          ["Workers arriving near Stockton · Library of Congress", "https://www.loc.gov/resource/cph.3c31042/"],
-          ["1942: Bracero Program · Library of Congress research guide", "https://guides.loc.gov/latinx-civil-rights/bracero-program"],
-          ["González Flores transcript · Bracero History Archive", "https://braceroarchive.org/items/185/"],
-          ["González Flores recording · UTEP Institute of Oral History, interview no. 1004", "https://scholarworks.utep.edu/interviews/1004/"],
+          ["Marjory Collins. Mexican agricultural workers arriving near Stockton, May 1943 · Library of Congress", "https://www.loc.gov/resource/cph.3c31042/"],
           ["Ngai · The Johnson-Reed Act of 1924 and the Reconstruction of Race in Immigration Law", "https://www.jstor.org/stable/j.ctt5hhr9r.10"],
-          ["Molina · Birthright Citizenship beyond Black and White", "https://www.jstor.org/stable/10.1525/j.ctt4cgfv5.8"]
+          ["Molina · Birthright Citizenship beyond Black and White", "https://www.jstor.org/stable/10.1525/j.ctt4cgfv5.8"],
+          ["Pablo Ruiz. Bracero oral history primary-source analysis. Course assignment."]
         ]
       }
     ]
@@ -41,11 +39,9 @@ const museumRooms = [
         story: "Marchers carried signs in support of Sal Castro, a teacher who supported the student walkouts. Students brought demands for bilingual education and classes that taught Mexican American history and contributions.",
         reading: "Carlos Tejeda connects those demands to rules against speaking Spanish in some schools and to curricula that overlooked students’ communities. Carlos Muñoz Jr. places the walkouts in the wider Chicano movement. Tara Yosso’s resistant capital gives us a way to name the organizing knowledge students used to challenge their schools.",
         sources: [
-          ["East L.A. Chicano Student Walkouts: 50 Years Later · UCLA Newsroom", "https://newsroom.ucla.edu/stories/east-l-a-chicano-student-walkouts:-50-years-later"],
-          ["Monte Perez attends the Roosevelt High School walkout · La Raza / UCLA", "https://artsandculture.google.com/asset/monte-perez-attends-the-roosevelt-high-school-walkout/iQGXHMky7L-pqA"],
-          ["East Los Angeles Walkouts · Library of Congress", "https://guides.loc.gov/latinx-civil-rights/east-la-walkouts"],
-          ["Tejeda · Genealogies of the Student “Blowouts” of 1968", "../Readings/Marching_Students_Chicana_and_Chicano_Activism_in_..._----_%281_Genealogies_of_the_Student_%E2%80%9CBlowouts%E2%80%9D_of_1968%29.pdf"],
-          ["Muñoz · Youth, Identity, Power", "../Readings/Munos%2C%20C.pdf"],
+          ["Bring Back Sal Castro · La Raza Photograph Collection, UCLA", "https://newsroom.ucla.edu/file?fid=5aa1fdb12cfac20c38072443"],
+          ["Tejeda · Genealogies of the Student “Blowouts” of 1968, in Marching Students", "https://muse.jhu.edu/book/12591"],
+          ["Carlos Muñoz Jr. Youth, Identity, Power: The Chicano Movement. Verso."],
           ["Yosso · Whose Culture Has Capital?", "https://doi.org/10.1080/1361332052000341006"]
         ]
       },
@@ -57,8 +53,8 @@ const museumRooms = [
         sources: [
           ["From Education to Action: Inside the Arizona Ethnic Studies Battle · Truthout", "https://truthout.org/articles/from-education-to-action-inside-the-arizona-ethnic-studies-battle/"],
           ["Precious Knowledge · PBS Independent Lens", "https://www.pbs.org/independentlens/documentaries/precious-knowledge/"],
-          ["UNIDOS’s April 2011 school board protest · Tucson Weekly", "https://www.tucsonweekly.com/newsopinion/vote-on-future-of-tusd-ethnic-studies-rescheduled-for-may-5-2703010/"],
-          ["Yosso · Whose Culture Has Capital?", "https://doi.org/10.1080/1361332052000341006"]
+          ["Yosso · Whose Culture Has Capital?", "https://doi.org/10.1080/1361332052000341006"],
+          ["Pablo Ruiz. Week 10 course journal, reflection on Precious Knowledge."]
         ]
       }
     ]
@@ -74,10 +70,9 @@ const museumRooms = [
         reading: "In The Broken Spears, Miguel León-Portilla brings together accounts from the Florentine Codex and Diego Muñoz Camargo’s account from a Tlaxcalan perspective. Linda Tuhiwai Smith’s discussion of remembering helps us ask how contributors, translators, and editors shape the histories we inherit.",
         sources: [
           ["Tlaxcalans Fight Alongside Spaniards · American Historical Association", "https://www.historians.org/resource/tlaxcalans-fight-alongside-spaniards/"],
-          ["Lienzo de Tlaxcala · Mexico’s Secretaría de Cultura", "https://www.gob.mx/cultura/es/articulos/el-lienzo-de-tlaxcala-los-tlaxcaltecas-y-su-labor-en-la-conquista"],
           ["Manuscript and translations · Getty Digital Florentine Codex", "https://florentinecodex.getty.edu/book/12/folio/1r?nhTexts=0&nhTexts=4&nhTexts=5&spTexts=0&spTexts=2"],
-          ["León-Portilla, ed. · The Broken Spears, chapter 1", "../Readings/5_Chapter_One_Omens_Foretelling_the_Arrival_of_the_Spaniards_page_3.pdf"],
-          ["Smith · Decolonizing Methodologies, “Remembering”", "../Readings/Smith%2C%20L.T..pdf"]
+          ["León-Portilla, ed. · The Broken Spears, chapter 1", "https://hdl.handle.net/2027/heb02772.0001.001"],
+          ["Linda Tuhiwai Smith. Decolonizing Methodologies. “Remembering,” chapter 8. Zed Books, 1999."]
         ]
       },
       {
@@ -87,10 +82,8 @@ const museumRooms = [
         reading: "In the course presentation on Martí, his years in exile are part of the story of Cuban independence. The newspaper lets us see that story through the people and clubs it records. Linda Tuhiwai Smith’s discussion of remembering offers a question for reading it today: whose experiences can we recover because someone decided they belonged in print?",
         sources: [
           ["Patria, no. 171, July 20, 1895 · Centro de Estudios Martianos via Patria Libros", "https://www.patrialibros.org/book/288"],
-          ["Patria, July 20, 1895 · Issue index", "https://www.ismaelillo.com/Patria/registro_general.htm"],
-          ["Patria, first issue · Digital Library of the Caribbean", "https://ufdc.ufl.edu/fr/AA00019218/00001"],
-          ["Patria (New York, 1892–1898) · Library of Congress", "https://www.loc.gov/item/sn86071646/"],
-          ["Smith · Decolonizing Methodologies, “Remembering”", "../Readings/Smith%2C%20L.T..pdf"]
+          ["Pablo Ruiz. José Martí and Cuban Independence. Course presentation."],
+          ["Linda Tuhiwai Smith. Decolonizing Methodologies. “Remembering,” chapter 8. Zed Books, 1999."]
         ]
       }
     ]
@@ -105,6 +98,8 @@ const museumRooms = [
         story: "Pablo Ruiz remembers translating documents for his parents. The work taught him how to communicate clearly, take responsibility, and move between different cultural settings. It was a skill he developed by helping his family.",
         reading: "Tara Yosso’s idea of community cultural wealth gives that experience a name. She describes the skills people develop through speaking and communicating across languages as linguistic capital. Seeing translation this way changes what counts as learning and helps schools recognize knowledge students already bring with them.",
         sources: [
+          ["Framed photograph of workers. Supplied by the curator. Photographer and date unknown."],
+          ["Pablo Ruiz. Week 10 course journal, reflection on translating for family."],
           ["Yosso · Whose Culture Has Capital?", "https://doi.org/10.1080/1361332052000341006"]
         ]
       },
@@ -115,7 +110,8 @@ const museumRooms = [
         reading: "In Decolonizing Methodologies, Smith examines how research tied to colonial power treated Indigenous peoples as subjects of study and discounted their own accounts. Apply Ruiz’s questions to a label in this museum. Giving the people whose experiences it describes a say in what gets shared could change who speaks, what details matter, and who the exhibit serves.",
         sources: [
           ["Cherríe Moraga: A Vital Voice · Brava for Women in the Arts", "https://www.brava.org/fierce-badass/2017/7/25/cherrie-moraga"],
-          ["Smith · Decolonizing Methodologies, introduction and chapter 1", "../Readings/Smith%2C%20L.T..pdf"],
+          ["Pablo Ruiz. Week 8 course journal, reflection on research and positionality."],
+          ["Linda Tuhiwai Smith. Decolonizing Methodologies. Introduction and chapter 1. Zed Books, 1999."],
           ["Related oral history: Cherríe Moraga · Smith College", "https://www.smith.edu/libraries/libs/ssc/vof/transcripts/Moraga.pdf"]
         ]
       }
@@ -125,7 +121,5 @@ const museumRooms = [
 
 const entranceSources = [
   ["González Flores · Bracero History Archive transcript", "https://braceroarchive.org/items/185/"],
-  ["González Flores · Institute of Oral History, UTEP, interview no. 1004", "https://scholarworks.utep.edu/interviews/1004/"],
-  ["Molina · Birthright Citizenship beyond Black and White", "https://www.jstor.org/stable/10.1525/j.ctt4cgfv5.8"],
-  ["Ngai · The Johnson-Reed Act of 1924 and the Reconstruction of Race in Immigration Law", "https://www.jstor.org/stable/j.ctt5hhr9r.10"]
+  ["González Flores · Interview by Laureano Martínez, Institute of Oral History, UTEP, no. 1004", "https://scholarworks.utep.edu/interviews/1004/"]
 ];
